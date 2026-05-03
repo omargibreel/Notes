@@ -813,12 +813,12 @@ app.Map("/ioption-monitor", (IOptionsMonitor<MySettings> options) =>
 
 ## Comparison
 
-|Feature|IConfiguration|IOptions|IOptionsSnapshot|IOptionsMonitor|
-|---|---|---|---|---|
-|Strongly Typed|No|Yes|Yes|Yes|
-|Hot Reloadable|No|No|Yes (Scoped)|Yes|
-|Lifetime|N/A|Singleton|Scoped|Singleton|
-|Updates on Change|No|No|Per Request|Real-time|
+| Feature           | IConfiguration | IOptions  | IOptionsSnapshot | IOptionsMonitor |
+| ----------------- | -------------- | --------- | ---------------- | --------------- |
+| Strongly Typed    | No             | Yes       | Yes              | Yes             |
+| Hot Reloadable    | No             | No        | Yes (Scoped)     | Yes             |
+| Lifetime          | N/A            | Singleton | Scoped           | Singleton       |
+| Updates on Change | No             | No        | Per Request      | Real-time       |
 
 ---
 

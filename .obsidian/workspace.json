@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Configurations.md",
+                "file": "Middlewares.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Configurations"
+              "title": "Middlewares"
             }
           }
         ]
@@ -183,8 +183,9 @@
   },
   "active": "a7a87732bbfd6029",
   "lastOpenFiles": [
-    "Untitled.md",
     "Configurations.md",
+    "Middlewares.md",
+    "Pasted image 20260503033612.png",
     "Auto Mapper.md",
     "Untitled.base",
     "Untitled.canvas",
